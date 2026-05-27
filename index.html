@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>명언 수첩</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="quote-screen">
+    <div class="card-navigator">
+      <button type="button" id="prev-btn" class="nav-btn" aria-label="이전 명언">&lt;</button>
+
+      <article class="quote-card">
+        <blockquote class="quote-block">
+          <p id="quote-text" class="quote-line"></p>
+        </blockquote>
+
+        <footer class="quote-footer">
+          <p class="author-info">
+            <span class="author-dash" aria-hidden="true">— </span>
+            <span id="author-name"></span>
+            <span class="author-sep"> · </span>
+            <span id="author-years"></span>
+          </p>
+        </footer>
+
+        <p id="quote-count" class="quote-count"></p>
+      </article>
+
+      <button type="button" id="next-btn" class="nav-btn" aria-label="다음 명언">&gt;</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
